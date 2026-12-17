@@ -3,6 +3,8 @@
 **Última actualización:** 16 de septiembre de 2026
 **Estado:** en producción, en periodo de prueba por la administración del museo.
 
+Contexto de negocio y usuario: [`contexto.md`](./contexto.md). Operación y respaldos: [`operacion.md`](./operacion.md).
+
 Este documento resume qué hace el sitio hoy, cómo está construido, y qué mejoras ya están identificadas para una siguiente etapa. Sirve como punto de partida para cualquier persona (o cualquier IA) que retome el proyecto más adelante.
 
 ---
